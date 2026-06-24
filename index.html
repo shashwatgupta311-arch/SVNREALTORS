@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SVN Realtors | Premium Real Estate</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#111827;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+box-shadow:0 2px 15px rgba(0,0,0,0.08);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#0f172a;
+}
+
+.logo span{
+color:#d4af37;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#111827;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#d4af37;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:850px;
+color:white;
+}
+
+.hero h1{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#d4af37;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:60px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about-text h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.about-text p{
+line-height:1.8;
+color:#555;
+}
+
+.properties{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:240px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#d4af37;
+font-size:22px;
+font-weight:700;
+margin-top:10px;
+}
+
+.stats{
+background:#0f172a;
+color:white;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.stat h2{
+font-size:50px;
+color:#d4af37;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact-box{
+background:white;
+padding:50px;
+border-radius:20px;
+max-width:700px;
+margin:auto;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.contact-box h3{
+font-size:30px;
+margin-bottom:20px;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">SVN <span>Realtors</span></div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#properties">Properties</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Find Your Dream Property</h1>
+<p>Luxury Homes • Premium Apartments • Commercial Spaces</p>
+<a href="#properties" class="btn">Explore Properties</a>
+</div>
+</section>
+
+<section id="about">
+<h1 class="section-title">Why Choose SVN Realtors?</h1>
+
+<div class="about">
+<img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80">
+
+<div class="about-text">
+<h2>Trusted Real Estate Experts</h2>
+
+<p>
+At SVN Realtors, we specialize in premium residential and commercial properties.
+Our mission is to help clients find the perfect investment and dream home with complete transparency and professionalism.
+</p>
+
+<br>
+
+<p>
+Whether you're buying, selling, or investing, our experienced team ensures a smooth and rewarding real estate journey.
+</p>
+</div>
+</div>
+</section>
+
+<section id="properties">
+<h1 class="section-title">Featured Properties</h1>
+
+<div class="properties">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Luxury Villa</h3>
+<p>Modern architecture with premium amenities.</p>
+<div class="price">₹2.5 Cr</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Premium Apartment</h3>
+<p>Located in the heart of the city.</p>
+<div class="price">₹95 Lakh</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Commercial Space</h3>
+<p>Ideal investment for growing businesses.</p>
+<div class="price">₹4.2 Cr</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="stats">
+<div class="stats-grid">
+
+<div class="stat">
+<h2>500+</h2>
+<p>Properties Sold</p>
+</div>
+
+<div class="stat">
+<h2>1000+</h2>
+<p>Happy Clients</p>
+</div>
+
+<div class="stat">
+<h2>15+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>98%</h2>
+<p>Client Satisfaction</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+
+<h1 class="section-title">Get In Touch</h1>
+
+<div class="contact-box">
+<h3>SVN Realtors</h3>
+
+<p>📍 Delhi NCR, India</p>
+<p>📞 +91 98765 43210</p>
+<p>✉️ info@svnrealtors.com</p>
+
+<br>
+
+<a href="#" class="btn">Schedule a Consultation</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 SVN Realtors. All Rights Reserved.
+</footer>
+
+</body>
+</html>
